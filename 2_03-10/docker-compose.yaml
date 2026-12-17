@@ -27,4 +27,10 @@ services:
     #test 2.7
     volumes:
       - ./database:/var/lib/postgresql
-  
+  #test 2.8, tmb se creo nginx.conf
+  nginx:
+    image: nginx
+    ports:
+      - 8000:80
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
