@@ -1,8 +1,8 @@
 services:
   backend:
     image: ronaldoflores3552/example-backend
-    ports:
-      - 8080:8080
+    # ports: #ya no es neceario para el 2.10
+    #   - 8080:8080
     environment:
       - REQUEST_ORIGIN=http://localhost:8000
       - REDIS_HOST=redis
@@ -14,8 +14,8 @@ services:
     restart: unless-stopped
   frontend:
     image: ronaldoflores3552/example-frontend
-    ports:
-      - 5001:5001
+    # ports: #ya no es neceario para el 2.10
+    #   - 5001:5001 
   redis:
     image: redis:7
   # del ejercicio 2.6 
