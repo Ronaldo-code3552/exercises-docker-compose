@@ -24,4 +24,7 @@ services:
     environment:
       - POSTGRES_PASSWORD=postgres
     restart: unless-stopped
+    #test 2.7
+    volumes:
+      - ./database:/var/lib/postgresql
   
